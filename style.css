@@ -1,0 +1,15 @@
+:root{color-scheme:light dark;--paper:#fbfaf4;--ink:#1d3331;--jade:#116659;--sun:#d56d4c;--rule:#58867742}
+@media(prefers-color-scheme:dark){:root{--paper:#172423;--ink:#e0ede7;--jade:#91d6bf;--sun:#eab588}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 -apple-system,"PingFang SC",sans-serif}
+main{width:min(43rem,88%);margin:0 auto 6rem}
+nav,footer{display:flex;align-items:center;justify-content:space-between;font-size:.95rem;gap:12px;padding:24px 0}
+nav{border-bottom:1px solid var(--rule)}
+nav b{display:flex;align-items:center;gap:10px;font:700 23px Songti SC,serif}
+nav b:before{content:'';border-radius:50%;width:17px;height:17px;background:var(--sun)}
+a{color:var(--jade);text-underline-offset:.25em}
+h1,h2{line-height:1.35;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,2.7rem);font-family:"Songti SC",serif;margin:3rem 0 1rem}
+h2{font-size:1.18rem;margin:2.3rem 0 .4rem}
+p{margin:.5rem 0}
+footer{margin-top:3rem;border-top:1px solid var(--rule)}
